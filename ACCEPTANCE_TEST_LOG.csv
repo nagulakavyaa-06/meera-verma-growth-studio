@@ -9,7 +9,7 @@ TC-06,Navigation,Desktop links reach targets,Desktop,NOT_TESTED,Navigation links
 TC-07,Navigation,Mobile menu keyboard toggle,Mobile,NOT_TESTED,Keyboard-operable menu implemented; not fully verified
 TC-08,Navigation,Escape closes mobile menu,Mobile,NOT_TESTED,Escape key handling implemented; not verified
 TC-09,Navigation,Visible keyboard focus,All,NOT_TESTED,Focus-visible styling implemented; visual verification not completed
-TC-10,Hero,WebP hero image loads,Website, PASS,Hero image visible on deployed website
+TC-10,Hero,WebP hero image loads,Website,PASS,Hero image visible on deployed website
 TC-11,Content,All three services represented,Website,IMPLEMENTED,Clarity Guidance and Momentum included
 TC-12,Content,Three process steps included,Website,IMPLEMENTED,Three process steps included
 TC-13,Form,Empty submission blocked,Website form,PASS,Live form displayed required-field errors
