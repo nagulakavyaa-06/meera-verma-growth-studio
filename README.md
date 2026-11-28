@@ -25,17 +25,19 @@ The production output is generated in `dist/`. Do not commit `node_modules/` or 
 - Development/build: `vite`
 
 ## Component structure
-- `src/App.jsx` — page composition
-- `src/components/Header.jsx` — brand header and responsive, keyboard-operable navigation; Escape closes the mobile menu
-- `src/components/Hero.jsx` — headline, CTA and supplied WebP hero illustration
-- `src/components/Services.jsx` — three service benefit cards with supplied SVG icons
-- `src/components/ProcessSteps.jsx` — three-step process
-- `src/components/RegistrationForm.jsx` — controlled local-only interest form
-- `src/components/Footer.jsx` — footer and local Privacy/Contact information panels
-- `src/styles/global.css` — small global reset, typography and visible focus treatment
-- Each component has a corresponding CSS Module.
-- `public/assets/` — supplied SVG logo/icons and WebP hero image
+All source files and assets are located in the repository root.
 
+- `main.jsx` — React application entry point
+- `App.jsx` — page composition
+- `Header.jsx` — brand header and responsive navigation
+- `Hero.jsx` — headline, CTA and WebP hero illustration
+- `Services.jsx` — three service benefit cards with SVG icons
+- `ProcessSteps.jsx` — three-step process
+- `RegistrationForm.jsx` — controlled local-only interest form
+- `Footer.jsx` — footer and information panels
+- `global.css` — global reset, typography and focus styles
+- `*.module.css` — component-specific CSS Modules
+- `logo.svg`, `icon_*.svg`, `hero_illustration.webp` — visual assets
 ## Registration behavior
 The form trims the name and requires at least two characters, validates a basic email syntax (not deliverability), restricts the program to the three supplied choices, and requires explicit consent. Field errors are associated with controls; the first invalid control receives focus. On success, an accessible status confirmation appears and the controlled field state is reset. No network request, mailing-list subscription, or browser persistence is used; submitted personal details are not transmitted or stored by this frontend.
 
