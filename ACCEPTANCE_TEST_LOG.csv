@@ -1,10 +1,11 @@
 
+
 Test_ID,Area,Test_Case,Viewport_or_Browser,Result,Evidence_or_Notes
 TC-01,Layout,Layout at narrow phone width,320px,NOT_TESTED,Responsive CSS authored; exact viewport not verified
 TC-02,Layout,Mobile reference layout,390px,NOT_TESTED,Mobile layout authored; exact viewport not verified
 TC-03,Layout,Tablet layout,768px,NOT_TESTED,Tablet CSS authored; exact viewport not verified
 TC-04,Layout,Small desktop layout,1024px,NOT_TESTED,Intermediate CSS authored; exact viewport not verified
-TC-05,Layout,Desktop reference layout,1440px,NOT_TESTED,Desktop CSS authored; exact viewport not verified
+TC-05,Layout,Desktop layout,1440px,NOT_TESTED,Desktop CSS authored; exact viewport not verified
 TC-06,Navigation,Desktop links reach targets,Desktop,NOT_TESTED,Navigation links implemented; individual interactions not verified
 TC-07,Navigation,Mobile menu keyboard toggle,Mobile,NOT_TESTED,Keyboard-operable menu implemented; not fully verified
 TC-08,Navigation,Escape closes mobile menu,Mobile,NOT_TESTED,Escape key handling implemented; not verified
@@ -26,3 +27,4 @@ TC-23,Browser,Safari smoke test,Safari,NOT_TESTED,iPhone access issue; complete 
 TC-24,Build,npm run build completes,Node.js 22.16.0,PASS,Vite production build completed successfully
 TC-25,Performance,Optimized WebP asset used,Asset,IMPLEMENTED,WebP hero image included
 TC-26,Quality,No browser console errors,Browser,NOT_TESTED,Console inspection not completed
+
