@@ -1,10 +1,10 @@
 import React from 'react';
-import Header from './components/Header.jsx';
-import Hero from './components/Hero.jsx';
-import Services from './components/Services.jsx';
-import ProcessSteps from './components/ProcessSteps.jsx';
-import RegistrationForm from './components/RegistrationForm.jsx';
-import Footer from './components/Footer.jsx';
+import Header from './Header.jsx';
+import Hero from './Hero.jsx';
+import Services from './Services.jsx';
+import ProcessSteps from './ProcessSteps.jsx';
+import RegistrationForm from './RegistrationForm.jsx';
+import Footer from './Footer.jsx';
 
 export default function App() {
   return (
