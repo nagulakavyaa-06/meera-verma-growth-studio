@@ -1,4 +1,5 @@
 
+
 import React from 'react';
 import { useEffect, useRef, useState } from 'react';
 import styles from './Header.module.css';
@@ -12,7 +13,6 @@ const links = [
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const menuRef = useRef(null);
   const toggleRef = useRef(null);
 
   useEffect(() => {
@@ -38,7 +38,7 @@ export default function Header() {
           aria-label="Meera Verma Growth Studio home"
           onClick={closeMenu}
         >
-          <img src="/assets/logo.svg" alt="Meera Verma Growth Studio" />
+          <img src="/logo.svg" alt="Meera Verma Growth Studio" />
         </a>
 
         <button
@@ -54,7 +54,6 @@ export default function Header() {
         </button>
 
         <nav
-          ref={menuRef}
           id="primary-navigation"
           className={`${styles.nav} ${open ? styles.navOpen : ''}`}
           aria-label="Primary navigation"
