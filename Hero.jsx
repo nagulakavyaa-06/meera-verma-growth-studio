@@ -1,4 +1,5 @@
 
+
 import React from 'react';
 import styles from './Hero.module.css';
 
@@ -26,11 +27,11 @@ export default function Hero() {
 
       <img
         className={styles.image}
-        src="/assets/hero_illustration.webp"
+        src="/hero_illustration.webp"
         alt="Illustration of a growth-planning dashboard showing progress and guidance"
         width="600"
         height="480"
-        fetchpriority="high"
+        fetchPriority="high"
       />
     </section>
   );
