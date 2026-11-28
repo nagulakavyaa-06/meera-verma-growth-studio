@@ -1,27 +1,28 @@
+
 Test_ID,Area,Test_Case,Viewport_or_Browser,Result,Evidence_or_Notes
-TC-01,Layout,320px narrow phone,320px,NOT_TESTED,"Responsive CSS breakpoint authored; runtime browser verification unavailable in this environment"
-TC-02,Layout,390px mobile reference,390px,NOT_TESTED,"Mobile layout authored against supplied 390px reference; runtime browser verification unavailable"
-TC-03,Layout,768px tablet,768px,NOT_TESTED,"Fluid tablet CSS authored; runtime browser verification unavailable"
-TC-04,Layout,1024px small desktop,1024px,NOT_TESTED,"Intermediate layout CSS authored; runtime browser verification unavailable"
-TC-05,Layout,1440px desktop reference,1440px,NOT_TESTED,"Desktop layout authored against supplied 1440px reference; runtime browser verification unavailable"
-TC-06,Navigation,desktop links reach targets,Desktop,NOT_TESTED,"Anchors target #home #services #process #register; browser interaction not run"
-TC-07,Navigation,mobile menu keyboard toggle,Mobile,NOT_TESTED,"Button uses aria-expanded and native keyboard activation; browser interaction not run"
-TC-08,Navigation,Escape closes mobile menu,Mobile,NOT_TESTED,"Escape key listener implemented; browser interaction not run"
-TC-09,Navigation,visible keyboard focus,All,NOT_TESTED,"Global :focus-visible styling authored; browser visual verification not run"
-TC-10,Hero,WebP loads with informative alt,All,NOT_TESTED,"Supplied hero_illustration.webp copied to public/assets; runtime image loading not verified"
-TC-11,Content,services all three represented,All,IMPLEMENTED,"Clarity, Guidance and Momentum copy included in Services component"
-TC-12,Content,three process steps visible,All,IMPLEMENTED,"All three required process steps included in ProcessSteps component"
-TC-13,Form,empty submission blocked,Form,IMPLEMENTED,"Client-side validation checks name, email, program and consent; runtime interaction not executed"
-TC-14,Form,invalid email rejected,Form,IMPLEMENTED,"Email syntax regex validation authored; deliverability is not asserted"
-TC-15,Form,full name under two chars rejected,Form,IMPLEMENTED,"Trimmed name length minimum of 2 characters authored"
-TC-16,Form,program must be selected,Form,IMPLEMENTED,"Only the three specified program values are accepted"
-TC-17,Form,consent required,Form,IMPLEMENTED,"Explicit consent checkbox required by validation"
-TC-18,Form,successful local confirmation,Form,IMPLEMENTED,"Accessible status message and state reset implemented; runtime interaction not executed"
-TC-19,Form,no external network submission,Form,IMPLEMENTED,"Submit handler calls preventDefault; no network/API/persistence code in form"
-TC-20,Accessibility,labels and errors linked,Form,IMPLEMENTED,"Explicit labels, aria-invalid and conditional aria-describedby attributes authored"
-TC-21,Browser,Chrome smoke test,Chrome,NOT_TESTED,"No browser automation/runtime browser available in this execution environment"
-TC-22,Browser,Firefox smoke test,Firefox,NOT_TESTED,"No browser automation/runtime browser available in this execution environment"
-TC-23,Browser,Safari smoke test,Safari,NOT_TESTED,"Safari unavailable in this execution environment"
-TC-24,Build,npm run build completes,Node.js 22.16.0,NOT_TESTED,"Attempted but blocked: npm install timed out; subsequent build reported vite: not found"
-TC-25,Performance,optimized WebP used,Asset,IMPLEMENTED,"Supplied WebP hero asset (11,756 bytes in source archive) copied to public/assets"
-TC-26,Quality,no browser console errors,Browser,NOT_TESTED,"No browser session available to inspect console"
+TC-01,Layout,Layout at narrow phone width,320px,NOT_TESTED,Responsive CSS authored; exact viewport not verified
+TC-02,Layout,Mobile reference layout,390px,NOT_TESTED,Mobile layout authored; exact viewport not verified
+TC-03,Layout,Tablet layout,768px,NOT_TESTED,Tablet CSS authored; exact viewport not verified
+TC-04,Layout,Small desktop layout,1024px,NOT_TESTED,Intermediate CSS authored; exact viewport not verified
+TC-05,Layout,Desktop reference layout,1440px,NOT_TESTED,Desktop CSS authored; exact viewport not verified
+TC-06,Navigation,Desktop links reach targets,Desktop,NOT_TESTED,Navigation links implemented; individual interactions not verified
+TC-07,Navigation,Mobile menu keyboard toggle,Mobile,NOT_TESTED,Keyboard-operable menu implemented; not fully verified
+TC-08,Navigation,Escape closes mobile menu,Mobile,NOT_TESTED,Escape key handling implemented; not verified
+TC-09,Navigation,Visible keyboard focus,All,NOT_TESTED,Focus-visible styling implemented; visual verification not completed
+TC-10,Hero,WebP hero image loads,Website, PASS,Hero image visible on deployed website
+TC-11,Content,All three services represented,Website,IMPLEMENTED,Clarity Guidance and Momentum included
+TC-12,Content,Three process steps included,Website,IMPLEMENTED,Three process steps included
+TC-13,Form,Empty submission blocked,Website form,PASS,Live form displayed required-field errors
+TC-14,Form,Invalid email rejected,Website form,PASS,Email validation tested
+TC-15,Form,Name under two characters rejected,Website form,PASS,Name validation implemented
+TC-16,Form,Program selection required,Website form,PASS,Program selection validation tested
+TC-17,Form,Consent required,Website form,PASS,Consent validation tested
+TC-18,Form,Successful local confirmation,Website form,PASS,Success confirmation displayed; no details transmitted or saved
+TC-19,Form,No external form submission,Website form,IMPLEMENTED,Local-only submit handler; no API submission implemented
+TC-20,Accessibility,Labels and errors linked,Form,IMPLEMENTED,Labels and validation attributes implemented
+TC-21,Browser,Chrome smoke test,Chrome,PASS,Website opened and registration form tested
+TC-22,Browser,Firefox smoke test,Firefox,NOT_TESTED,BrowserStack session timed out during sign-in
+TC-23,Browser,Safari smoke test,Safari,NOT_TESTED,iPhone access issue; complete browser test not confirmed
+TC-24,Build,npm run build completes,Node.js 22.16.0,PASS,Vite production build completed successfully
+TC-25,Performance,Optimized WebP asset used,Asset,IMPLEMENTED,WebP hero image included
+TC-26,Quality,No browser console errors,Browser,NOT_TESTED,Console inspection not completed
