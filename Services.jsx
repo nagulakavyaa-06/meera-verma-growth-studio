@@ -6,17 +6,17 @@ const services = [
   {
     title: 'Clarity',
     description: 'Define your next steps with a clear plan.',
-    icon: '/assets/icon_clarity.svg'
+    icon: '/icon_clarity.svg'
   },
   {
     title: 'Guidance',
     description: 'Build skills with focused expert support.',
-    icon: '/assets/icon_guidance.svg'
+    icon: '/icon_guidance.svg'
   },
   {
     title: 'Momentum',
     description: 'Track progress and keep moving forward.',
-    icon: '/assets/icon_momentum.svg'
+    icon: '/icon_momentum.svg'
   }
 ];
 
